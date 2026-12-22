@@ -1,0 +1,32 @@
+/* Shared look for every game: one pixel diorama floating on the page, quiet monospace chrome around it. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161a);--ink:light-dark(#1c1b19,#ecebe6);--muted:light-dark(#8b877f,#8d8a84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--ink)}
+body{font:13px/1.35 ui-monospace,"Cascadia Mono",Consolas,Menlo,monospace;overflow:hidden}
+#stage{position:fixed;inset:0;display:grid;place-items:center}
+canvas{display:block;image-rendering:pixelated;touch-action:none;cursor:pointer;outline:none;-webkit-user-select:none;user-select:none}
+#score{position:fixed;top:14px;left:16px;display:grid;gap:2px;pointer-events:none}
+#big{font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+#small{color:var(--muted)}
+#bottom{position:fixed;left:16px;right:16px;bottom:14px;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;pointer-events:none}
+#status{color:var(--muted)}
+.link{font:inherit;color:var(--muted);background:none;border:0;padding:10px;margin:0;cursor:pointer;pointer-events:auto;min-height:40px}
+.link:hover,.link:focus-visible,.link[aria-expanded=true]{color:var(--ink)}
+#mute{margin:-10px;white-space:nowrap}
+#menu{position:fixed;top:4px;left:50%;transform:translateX(-50%);z-index:5;text-align:center}
+#list{list-style:none;margin:0;padding:4px 0;background:var(--bg);border:1px solid var(--ink);min-width:190px;text-align:left}
+#list[hidden]{display:none}
+#list a{display:flex;justify-content:space-between;gap:16px;padding:10px 12px;color:var(--ink);text-decoration:none}
+#list a:hover,#list a:focus-visible{background:var(--ink);color:var(--bg);outline:none}
+#list a[aria-current=page]::after{content:"•"}
+#rules-open{position:fixed;top:4px;right:6px;z-index:5}
+#rules{width:min(360px,calc(100vw - 32px));padding:16px;border:1px solid var(--ink);color:var(--ink);background:var(--bg);font:inherit}
+#rules::backdrop{background:rgba(127,127,127,.35)}
+#rules h2{margin:0 0 10px;font:inherit;font-weight:600}
+#rules ol{margin:0 0 8px;padding-left:18px}#rules li{margin-bottom:8px}
+#rules .row{text-align:right}#rules .link{margin:0 -10px -10px;color:var(--ink)}
+#credits{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);color:var(--muted);white-space:nowrap;pointer-events:none}
+#credits a{color:inherit;text-underline-offset:2px;pointer-events:auto}
+@media (max-width:1100px){#credits{bottom:44px}}
+@media (max-width:600px){#credits{bottom:78px}#small{max-width:60vw}}
