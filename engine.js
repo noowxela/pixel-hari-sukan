@@ -1,5 +1,5 @@
 'use strict';
-// Sukan Taman engine: renderer, scenery, people, HUD and sound, shared by every game as globals.
+// Pixel Hari Sukan engine: renderer, scenery, people, HUD and sound, shared by every game as globals.
 // Load it after the page markup (it needs #c, #big, #small, #status), then shell.js, then the game.
 /* Pixel renderer adapted from Pixel Plays engine.js (github.com/amirmushichge/pixel-plays).
    MIT License. Copyright (c) 2026 Amir Mushich.
