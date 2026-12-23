@@ -21,6 +21,10 @@ const SukanTaman = (() => {
     toggle.setAttribute('aria-expanded', 'false'); toggle.setAttribute('aria-controls', 'list');
     const list = document.createElement('ul');
     list.id = 'list'; list.hidden = true;
+    const home = document.createElement('li'), homeLink = document.createElement('a');
+    homeLink.href = '../index.html'; // explicit index.html, so the hub also opens from disk and under /pixel-hari-sukan/
+    homeLink.textContent = 'All games';
+    home.append(homeLink); list.append(home);
     for (const g of GAMES) {
       const li = document.createElement('li'), a = document.createElement('a');
       a.href = '../' + g.id + '/index.html'; // explicit index.html, so the links also work when opened from disk

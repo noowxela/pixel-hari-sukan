@@ -2,19 +2,64 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sukan Taman</title>
-<meta http-equiv="refresh" content="0; url=bola-keranjang/index.html">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pixel Hari Sukan</title>
+<meta name="description" content="Pixel sports in a Malaysian park. Five small browser games, each an isometric pixel diorama of a taman.">
 <link rel="stylesheet" href="style.css">
 </head>
-<body style="overflow:auto;padding:24px">
-<p>Sukan Taman · pixel sports in a Malaysian park</p>
-<ul>
-  <li><a href="bola-keranjang/index.html">Bola Keranjang</a></li>
-  <li><a href="badminton/index.html">Badminton</a></li>
-  <li><a href="bola-sepak/index.html">Bola Sepak</a></li>
-  <li><a href="lari-100m/index.html">Lari 100m</a></li>
-  <li><a href="lontar-peluru/index.html">Lontar Peluru</a></li>
-</ul>
+<body class="hub">
+  <header>
+    <a class="mark" href="index.html">Pixel Hari Sukan</a>
+    <nav aria-label="Sections"><a href="#games">Games</a></nav>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Pixel sports in a Malaysian park</h1>
+      <p>Five small browser games, each shown as an isometric pixel diorama of a taman. Play in a minute, on a phone or a laptop.</p>
+    </section>
+    <section id="games" aria-labelledby="games-h">
+      <h2 id="games-h">Games <span>5</span></h2>
+      <ul class="grid">
+        <li class="card">
+          <a href="bola-keranjang/index.html">
+            <img src="img/bola-keranjang.png" width="1000" height="750" alt="Bola Keranjang: Ten shots around the arc, five 2-pointers then five 3-pointers; an adik fetches the ball.">
+            <span class="t">Bola Keranjang</span>
+            <span class="l">Ten shots around the arc, five 2-pointers then five 3-pointers; an adik fetches the ball.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="badminton/index.html">
+            <img src="img/badminton.png" width="1000" height="750" alt="Badminton: Rally-point game against Uncle, first to 11.">
+            <span class="t">Badminton</span>
+            <span class="l">Rally-point game against Uncle, first to 11.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="bola-sepak/index.html">
+            <img src="img/bola-sepak.png" width="1000" height="750" alt="Bola Sepak: Five penalties against a keeper who reads you better each kick.">
+            <span class="t">Bola Sepak</span>
+            <span class="l">Five penalties against a keeper who reads you better each kick.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="lari-100m/index.html">
+            <img src="img/lari-100m.png" width="1000" height="750" alt="Lari 100m: Hari Sukan 100 metres for Kuning in lane 3; two false starts and you are out.">
+            <span class="t">Lari 100m</span>
+            <span class="l">Hari Sukan 100 metres for Kuning in lane 3; two false starts and you are out.</span>
+          </a>
+        </li>
+        <li class="card">
+          <a href="lontar-peluru/index.html">
+            <img src="img/lontar-peluru.png" width="1000" height="750" alt="Lontar Peluru: Three shot put throws against the other rumah sukan.">
+            <span class="t">Lontar Peluru</span>
+            <span class="l">Three shot put throws against the other rumah sukan.</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <span>style &amp; engine from <a href="https://github.com/amirmushichge/pixel-plays" target="_blank" rel="noopener noreferrer">Pixel Plays</a> by AmirMushich (MIT)</span>
+  </footer>
 </body>
 </html>
